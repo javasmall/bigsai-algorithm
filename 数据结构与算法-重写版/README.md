@@ -2,7 +2,7 @@
 
 11 章，69 篇图解教程，示例使用 Java。初学可以从绪论顺着读；复习时按章节找题，先看图手推一遍，再对照代码。
 
-[返回仓库首页](../readme.md) · [查看原版文章](../数据结构与算法/)
+**[下载全书 PDF（700 页，约 98 MB）](https://github.com/javasmall/bigsai-algorithm/releases/download/pdf-java-2026-12-27/bigsai-algorithm-java-2026-12-27.pdf)** · [返回仓库首页](../readme.md) · [查看原版文章](../数据结构与算法/)
 
 ## 00 · 绪论与复杂度
 

@@ -2,6 +2,7 @@
 
 从复杂度分析、线性表到图算法和工程实战，共 11 章、69 篇 Java 图解教程，配有 473 张插图。下方保留原版文章和题解目录。
 
+**[下载 Java 图解重写版 PDF（700 页，约 98 MB）](https://github.com/javasmall/bigsai-algorithm/releases/download/pdf-java-2026-12-27/bigsai-algorithm-java-2026-12-27.pdf)** · [在线阅读](数据结构与算法-重写版/README.md) · [查看发布说明](https://github.com/javasmall/bigsai-algorithm/releases/tag/pdf-java-2026-12-27)
 
 ## 前言
 
@@ -9,7 +10,7 @@
 
 本仓库后面还会接纳其他优秀数据结构与算法的文章、题解。如果有问题请联系笔者vx：bigsai66
 
-资源会会整理成pdf送给大家！欢迎大家扫码关注公众号：**bigsai**
+欢迎大家扫码关注公众号 **bigsai**！
 
 ![数据结构与算法](assets/数据结构与算法.png)
 
@@ -359,7 +360,7 @@
 
 
 
-资源会优先在公众号发布，本文档后期也会整理成pdf送给大家！欢迎大家扫码关注公众号：**bigsai**
+想离线阅读，可以[下载《数据结构与算法 · Java 图解重写版》PDF](https://github.com/javasmall/bigsai-algorithm/releases/download/pdf-java-2026-12-27/bigsai-algorithm-java-2026-12-27.pdf)。更多资源会优先在公众号 **bigsai** 发布，欢迎扫码关注！
 
 
 
